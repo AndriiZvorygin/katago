@@ -1,3 +1,5 @@
+![katago](icon.png)
+
 # KataGo Remote Runtime
 
 This container is meant for a remote GPU host such as `mriczo` or `swac`. Local Pyash does not need KataGo installed; it enqueues durable GPU work and a `gpu_worker` submits jobs to the remote `gpu-housekeeper`.
